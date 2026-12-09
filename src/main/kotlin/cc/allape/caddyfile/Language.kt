@@ -13,7 +13,7 @@ class CaddyfileLanguage : Language("Caddyfile") {
 
 class CaddyfileIcons {
     companion object {
-        val FILE: Icon by lazy { getIcon("/META-INF/pluginIcon.svg", CaddyfileIcons::class.java) }
+        val FILE: Icon by lazy { getIcon("/icons/pluginIcon.svg", CaddyfileIcons::class.java) }
     }
 }
 
@@ -33,6 +33,7 @@ class CaddyfileFileType : LanguageFileType(CaddyfileLanguage.INSTANCE) {
 
     override fun getIcon(): Icon {
         return CaddyfileIcons.FILE
+//        return AllIcons.FileTypes.Any_type
     }
 
     companion object {
